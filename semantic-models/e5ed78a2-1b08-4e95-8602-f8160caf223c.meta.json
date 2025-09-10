@@ -1,0 +1,22 @@
+{
+  "iri": "e5ed78a2-1b08-4e95-8602-f8160caf223c",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "DCAT-AP-CZ: Specifikace pro vyhlášku č. 360/2023 Sb., o dlouhodobém řízení informačních systémů veřejné správy"
+    },
+    "description": {
+      "en": "Semantic model for the profile"
+    }
+  },
+  "metadata": {
+    "creationDate": "2025-09-10T11:50:16.172Z",
+    "modificationDate": "2025-09-10T11:50:16.215Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-09-10T11:51:13.145Z",
+  "_exportedBy": "http://localhost:3100"
+}

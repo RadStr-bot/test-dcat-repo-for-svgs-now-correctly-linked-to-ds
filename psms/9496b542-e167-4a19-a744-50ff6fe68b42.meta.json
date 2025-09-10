@@ -1,0 +1,24 @@
+{
+  "iri": "9496b542-e167-4a19-a744-50ff6fe68b42",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Katalog",
+      "en": "Catalogue"
+    },
+    "description": {
+      "cs": "Datová struktura pro Katalog. Řízená kolekce metadat o datových sadách a datových službách",
+      "en": "Data structure for Catalogue. A catalogue or repository that hosts the Datasets or Data Services being described."
+    }
+  },
+  "metadata": {
+    "creationDate": "2025-09-10T11:50:16.017Z",
+    "modificationDate": "2025-09-10T11:50:16.070Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-09-10T11:51:13.141Z",
+  "_exportedBy": "http://localhost:3100"
+}

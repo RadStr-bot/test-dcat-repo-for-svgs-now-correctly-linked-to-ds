@@ -1,0 +1,15 @@
+{
+  "iri": "rlmju",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/sgov"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2025-09-10T11:50:16.558Z",
+    "modificationDate": "2025-09-10T11:50:16.594Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-09-10T11:51:13.153Z",
+  "_exportedBy": "http://localhost:3100"
+}
